@@ -4,7 +4,7 @@
 
 下载完成以后，将以下几个文件替换到网站现有的位置（如果你修改过下列文件，请注意自行备份）：
 
-- __/api/index.php____
+- __/api/index.php__
 - __/configuration.php__ （核心配置文件，本次更新只是多了一个 invite 配置项，自己加上去就好了）
 - __/core/Utils.php__
 - __/modules/profile.php__
